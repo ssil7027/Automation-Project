@@ -1,0 +1,3 @@
+
+Launch Chrome browser and navigate to Brakes Application URL
+Click on Cart icon and verify navigation
