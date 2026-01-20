@@ -8,7 +8,6 @@ public class BrakesHome {
 
     public static void launchBrakesApplication() {
         BrakesHomePage.launchBrakesApplication();
-        brakesHomePage.sleep(2); // Wait 2 seconds for page to load
     }
 
     public static void acceptCookies() {
@@ -26,6 +25,11 @@ public class BrakesHome {
     public static void clickCartIcon() {
         brakesHomePage.clickCartIcon();
     }
+
+    public static void clickCategory(String categoryName) {
+        brakesHomePage.clickCategory(categoryName);
+    }
+
 
     public static void quitApplication() {
         brakesHomePage.quitApplication();

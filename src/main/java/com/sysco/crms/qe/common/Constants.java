@@ -6,7 +6,7 @@ public class Constants {
     public static final String TEST_PROJECT = System.getProperty("test.project", "Brakes_Hybris_B2B");
     public static final String TEST_ENV = System.getProperty("test.env", "QA");
     public static String TEST_RELEASE = System.getProperty("test.release", "TEMP_TEST");
-    public static final boolean UPDATE_DASHBOARD = Boolean.parseBoolean(System.getProperty("update.dashboard", "true"));
+    public static final boolean UPDATE_DASHBOARD = Boolean.parseBoolean(System.getProperty("update.dashboard", "false"));
     public static final boolean UPDATE_QMETRY = Boolean.parseBoolean(System.getProperty("update.qmetry", "false"));
     public static final boolean BUILD_GENERATE = Boolean.parseBoolean(System.getProperty("build.generate", "false"));
     public static String QLYTICS_DAILY_WEEKLY_BUILD = System.getProperty("daily.weekly.build", "daily");
@@ -22,6 +22,8 @@ public class Constants {
     public static final String QMETRY_CUSTOM_FIELD_MAP = System.getProperty("qmetry.custom.fields.map", "{\"Automatable\":\"Yes\",\"Automated\":\"Yes\",\"QCenter Tracker\":\"SUTAP Regression\"}");
 
     public static final String APP_URL = "https://www.brakesce.co.uk/";
+    public static final String CATEGORY_NAME = "Glassware";
+    public static final String PRODUCT_ITEM_CODE = "141678";
 
     public static final boolean EMAIL_SEND = Boolean.parseBoolean(System.getProperty("send.email", "false"));
     public static final String EMAIL_RECIPIENT = System.getProperty("email.recipient", "");
